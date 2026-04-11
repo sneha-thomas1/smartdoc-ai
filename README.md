@@ -75,6 +75,3 @@ Upload document → Ask question → Get AI answer
 
 ---
 
-# 👨‍💻 Author
-
-AI Engineering project demonstrating RAG systems using LangChain.
